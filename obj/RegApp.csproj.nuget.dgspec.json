@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\mudat\\OneDrive\\Desktop\\RegApp\\RegApp.csproj": {}
+    "C:\\Users\\mudat\\OneDrive\\Desktop\\Reg\\RegApp.csproj": {}
   },
   "projects": {
-    "C:\\Users\\mudat\\OneDrive\\Desktop\\RegApp\\RegApp.csproj": {
+    "C:\\Users\\mudat\\OneDrive\\Desktop\\Reg\\RegApp.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\mudat\\OneDrive\\Desktop\\RegApp\\RegApp.csproj",
+        "projectUniqueName": "C:\\Users\\mudat\\OneDrive\\Desktop\\Reg\\RegApp.csproj",
         "projectName": "RegApp",
-        "projectPath": "C:\\Users\\mudat\\OneDrive\\Desktop\\RegApp\\RegApp.csproj",
+        "projectPath": "C:\\Users\\mudat\\OneDrive\\Desktop\\Reg\\RegApp.csproj",
         "packagesPath": "C:\\Users\\mudat\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\mudat\\OneDrive\\Desktop\\RegApp\\obj\\",
+        "outputPath": "C:\\Users\\mudat\\OneDrive\\Desktop\\Reg\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\mudat\\AppData\\Roaming\\NuGet\\NuGet.Config"
